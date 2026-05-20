@@ -52,7 +52,7 @@ public class Usuario {
 		this.usuario = usuario;
 	}
 
-	public String getFot() {
+	public String getFoto() {
 		return foto;
 	}
 
