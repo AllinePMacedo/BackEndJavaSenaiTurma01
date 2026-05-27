@@ -12,6 +12,7 @@ import SENAI.Ipiranga.com.blogPessoal.Model.Usuario;
 
 public interface UsuarioRepository  extends JpaRepository<Usuario,Long> { //usuari...filha do jpa..long é a chave primaria..interface só herda metodos
 	public List<Usuario> findAllByNomeContainingIgnoreCase(String nome);
+	public Optional<Usuario> findByUsuarioAndSenha(String usuario, String senha);
 	public Optional<Usuario> findByUsuario(String Usuario);
 	
 
